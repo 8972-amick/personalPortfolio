@@ -435,6 +435,8 @@ nav a:hover::after {
 .js { width: 70%; background: #e63946; }
 .mysql { width: 80%; background: #1aa3b5; }
 .react { width: 70%; background: #61dafb; }
+.java { width: 65%; background: #d58337; }
+.python { width: 50%; background: #a65471; }
 
 /* Responsive */
 @media (max-width: 768px) {
